@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Periodic Properties Presentation</title>
+    <meta
+      name="description"
+      content="Interactive presentation on the development of the periodic table, shells, valency, periodicity, and periodic properties."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=IBM+Plex+Mono:wght@500;600&family=Space+Grotesk:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/reveal.js@5/dist/reveal.css"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="reveal">
+      <div class="slides">
+        <section
+          class="cover-slide"
+          data-background-gradient="linear-gradient(135deg, #081322 0%, #10394f 48%, #6d3fd2 100%)"
+        >
+          <div class="slide-shell cover-grid">
+            <div class="cover-copy">
+              <p class="kicker">Chemistry Lecture Deck</p>
+              <h1>Periodic Properties and Variations of Properties</h1>
+              <p class="lede">
+                A presentable GitHub lecture on how the periodic table evolved,
+                why periodicity happens, how shells and valency shape element
+                behavior, and how properties change across periods and down groups.
+              </p>
+              <div class="pill-row">
+                <span class="pill">Dobereiner</span>
+                <span class="pill">Newlands</span>
+                <span class="pill">Mendeleev</span>
+                <span class="pill">Modern periodic table</span>
+                <span class="pill">Periodic trends</span>
+                <span class="pill">Alkali vs halogens</span>
+              </div>
+            </div>
+
+            <div class="cover-stack">
+              <article class="hero-card accent-cyan">
+                <span class="stage-label">Focus</span>
+                <strong>Understand the pattern</strong>
+                <p>
+                  The periodic table is not a list to memorize. It is a pattern
+                  to decode.
+                </p>
+              </article>
+              <article class="hero-card">
+                <span class="stage-label">Style</span>
+                <strong>Lecture + live interaction</strong>
+                <p>
+                  Use the element explorer, the trend lab, and the quiz while presenting.
+                </p>
+              </article>
+              <article class="hero-card">
+                <span class="stage-label">Goal</span>
+                <strong>Explain causes, not just trends</strong>
+                <p>
+                  Each property is linked to nuclear charge, shells, shielding, and valence electrons.
+                </p>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section
+          data-background-gradient="linear-gradient(135deg, #071526 0%, #122b45 100%)"
+        >
+          <div class="slide-shell">
+            <p class="kicker">Session Map</p>
+            <h2>How the lecture moves from discovery to periodic trends</h2>
+            <div class="agenda-grid">
+              <article class="agenda-card">
+                <span class="agenda-no">01</span>
+                <h3>Historical development</h3>
+                <p>Dobereiner, Newlands, and Mendeleev built the path toward the modern table.</p>
+              </article>
+              <article class="agenda-card">
+                <span class="agenda-no">02</span>
+                <h3>Modern periodic table</h3>
+                <p>7 periods, 18 groups, blocks, valence electrons, and atomic number order.</p>
+              </article>
+              <article class="agenda-card">
+                <span class="agenda-no">03</span>
+                <h3>Shells and valency</h3>
+                <p>Electronic configuration explains placement, combining capacity, and reactivity.</p>
+              </article>
+              <article class="agenda-card">
+                <span class="agenda-no">04</span>
+                <h3>Cause of periodicity</h3>
+                <p>Properties repeat because outer-shell electronic patterns repeat.</p>
+              </article>
+              <article class="agenda-card">
+                <span class="agenda-no">05</span>
+                <h3>Periodic properties</h3>
+                <p>Atomic size, metallic character, ionization potential, affinity, and electronegativity.</p>
+              </article>
+              <article class="agenda-card">
+                <span class="agenda-no">06</span>
+                <h3>Special comparisons</h3>
+                <p>Light elements, mass number relation, alkali metals, halogens, and revision.</p>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section
+          data-background-gradient="linear-gradient(135deg, #101228 0%, #352d6d 100%)"
+        >
+          <div class="slide-shell">
+            <p class="kicker">History Trail</p>
+            <h2>How scientists gradually learned to organize the elements</h2>
+            <div class="history-grid">
+              <article class="feature-card">
+                <span class="micro-tag">Dobereiner Triads</span>
+                <h3>Small groups of three</h3>
+                <p>
+                  He noticed that some groups of three elements had similar properties, and the atomic mass of the middle one was roughly the average of the other two.
+                </p>
+                <div class="mini-note">Worked for only a few sets like Li, Na, K.</div>
+              </article>
+              <article class="feature-card">
+                <span class="micro-tag">Newlands Octaves</span>
+                <h3>Every eighth element repeats</h3>
+                <p>
+                  When arranged by increasing atomic mass, Newlands found that every eighth element showed similar behavior, much like musical octaves.
+                </p>
+                <div class="mini-note">Useful mainly for lighter elements.</div>
+              </article>
+              <article class="feature-card">
+                <span class="micro-tag">Mendeleev Table</span>
+                <h3>Patterns plus prediction</h3>
+                <p>
+                  Mendeleev arranged elements by atomic mass and chemical properties, left gaps for missing elements, and predicted their properties correctly.
+                </p>
+                <div class="mini-note">Could not fully explain isotopes and some mass-order anomalies.</div>
+              </article>
+            </div>
+            <div class="signal-row">
+              <div class="signal-card">Triads showed similarity</div>
+              <div class="signal-card">Octaves showed repetition</div>
+              <div class="signal-card">Mendeleev turned repetition into a working table</div>
+            </div>
+          </div>
+        </section>
+
+        <section
+          class="dense-slide"
+          data-background-gradient="linear-gradient(135deg, #0b1724 0%, #12525b 100%)"
+        >
+          <div class="slide-shell">
+            <p class="kicker">Modern Table</p>
+            <h2>Salient features of the modern periodic table</h2>
+            <div class="grid-2 align-start">
+              <div class="card stack-card">
+                <div class="bullet-card">
+                  <strong>Atomic number decides position</strong>
+                  <p>Elements are arranged in increasing atomic number, not increasing atomic mass.</p>
+                </div>
+                <div class="bullet-card">
+                  <strong>7 periods and 18 groups</strong>
+                  <p>Horizontal rows are periods; vertical columns are groups.</p>
+                </div>
+                <div class="bullet-card">
+                  <strong>Similar valence electrons, similar properties</strong>
+                  <p>Elements in the same group usually have the same outer-shell electron count.</p>
+                </div>
+                <div class="bullet-card">
+                  <strong>Blocks organize electron filling</strong>
+                  <p>The table is split into s-block, p-block, d-block, and f-block.</p>
+                </div>
+                <div class="bullet-card">
+                  <strong>Metals left, non-metals right</strong>
+                  <p>Metalloids lie near the staircase boundary between the two regions.</p>
+                </div>
+              </div>
+
+              <div class="card block-card">
+                <h3>Periodic table map</h3>
+                <div class="block-grid">
+                  <div class="block-band block-s">
+                    <span>s-block</span>
+                    <p>Groups 1 and 2 plus helium</p>
+                  </div>
+                  <div class="block-band block-p">
+                    <span>p-block</span>
+                    <p>Groups 13 to 18</p>
+                  </div>
+                  <div class="block-band block-d">
+                    <span>d-block</span>
+                    <p>Transition elements</p>
+                  </div>
+                  <div class="block-band block-f">
+                    <span>f-block</span>
+                    <p>Lanthanoids and actinoids</p>
+                  </div>
+                </div>
+                <div class="quote-banner">
+                  The modern table solves the old mass-order problems because atomic number tracks the real identity of the atom.
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section
+          class="dense-slide element-slide"
+          data-background-gradient="linear-gradient(135deg, #10172e 0%, #0d4e7a 100%)"
+        >
+          <div class="slide-shell">
+            <p class="kicker">Atomic Design</p>
+            <h2>Atomic number, shells, and valency build the logic of the table</h2>
+            <div class="grid-2 align-start">
+              <div class="card">
+                <div class="simulator-head">
+                  <h3>Interactive element explorer</h3>
+                  <p>Use the first 20 elements to explain atomic number, shell filling, and valency.</p>
+                </div>
+                <label class="control-block">
+                  <span class="control-head">
+                    <span>Selected atomic number</span>
+                    <strong id="elementRangeLabel" class="control-value">11</strong>
+                  </span>
+                  <input id="elementRange" type="range" min="1" max="20" step="1" value="11" />
+                </label>
+                <div id="elementChooser" class="element-chooser"></div>
+              </div>
+
+              <div id="elementDetail" class="card detail-card"></div>
+            </div>
+          </div>
+        </section>
+
+        <section
+          data-background-gradient="linear-gradient(135deg, #0e1123 0%, #5e2a5f 100%)"
+        >
+          <div class="slide-shell">
+            <p class="kicker">Cause of Periodicity</p>
+            <h2>Properties repeat because the outer-shell pattern repeats</h2>
+            <div class="grid-2 align-start">
+              <div class="card stack-card">
+                <div class="bullet-card">
+                  <strong>Atomic number increases one by one</strong>
+                  <p>Each new element adds one proton and, in a neutral atom, one electron.</p>
+                </div>
+                <div class="bullet-card">
+                  <strong>Electrons fill shells in a pattern</strong>
+                  <p>As shells fill, the number of valence electrons changes in a repeating sequence.</p>
+                </div>
+                <div class="bullet-card">
+                  <strong>Same valence-shell structure gives similar chemistry</strong>
+                  <p>That is why group members behave alike and why trends recur after a period ends.</p>
+                </div>
+                <div class="bullet-card">
+                  <strong>Shielding and effective nuclear pull also repeat systematically</strong>
+                  <p>That produces recurring patterns in size, metallic nature, and energy changes.</p>
+                </div>
+              </div>
+
+              <div class="card chart-card">
+                <svg id="valencyChart" viewBox="0 0 640 360" aria-label="Valence electron periodicity chart"></svg>
+                <p class="footnote">
+                  This chart uses the first 20 elements to show how outer-shell electron count rises and then resets.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section
+          class="dense-slide trend-slide"
+          data-background-gradient="linear-gradient(135deg, #0c1526 0%, #255271 100%)"
+        >
+          <div class="slide-shell">
+            <p class="kicker">Trend Lab</p>
+            <h2>Inspect periodic properties across a period with one interactive lab</h2>
+            <div class="signal-strip left">
+              <div class="signal-chip">Across a period</div>
+              <div class="signal-chip">Down a group</div>
+              <div class="signal-chip">Reason behind the trend</div>
+            </div>
+            <div id="trendTabs" class="selector-row compact-selector"></div>
+            <label class="control-block trend-control">
+              <span class="control-head">
+                <span>Selected element in Period 3</span>
+                <strong id="periodThreeLabel" class="control-value">Na</strong>
+              </span>
+              <input id="periodThreeRange" type="range" min="0" max="6" step="1" value="0" />
+            </label>
+            <div class="grid-2 align-start">
+              <div id="trendFeature" class="card"></div>
+              <div class="card chart-card">
+                <svg id="trendChart" viewBox="0 0 640 360" aria-label="Periodic trend chart"></svg>
+                <p class="footnote">Relative trend scale for teaching direction and comparison, not laboratory measurement values.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section
+          data-background-gradient="linear-gradient(135deg, #101127 0%, #604e17 100%)"
+        >
+          <div class="slide-shell">
+            <p class="kicker">Property Deep Dive</p>
+            <h2>Atomic size and metallic character</h2>
+            <div class="grid-2 align-start">
+              <div class="card insight-card">
+                <span class="micro-tag">Atomic size</span>
+                <h3>Radius decreases across, increases down</h3>
+                <p>
+                  Across a period, electrons are added to the same shell while nuclear charge increases, so the atom is pulled inward.
+                </p>
+                <p>
+                  Down a group, extra shells are added, so the outer electrons stay farther away even though the nucleus is stronger.
+                </p>
+                <div class="trend-direction">
+                  <span>Across period: decreases</span>
+                  <span>Down group: increases</span>
+                </div>
+              </div>
+              <div class="card insight-card">
+                <span class="micro-tag">Metallic character</span>
+                <h3>Ease of losing electrons</h3>
+                <p>
+                  Metallic character is the tendency to lose electrons and form positive ions. It decreases across a period and increases down a group.
+                </p>
+                <p>
+                  Large atoms with loosely held valence electrons behave more metallic than small atoms with tightly held outer electrons.
+                </p>
+                <div class="trend-direction">
+                  <span>Across period: decreases</span>
+                  <span>Down group: increases</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section
+          data-background-gradient="linear-gradient(135deg, #17112a 0%, #31765f 100%)"
+        >
+          <div class="slide-shell">
+            <p class="kicker">Property Deep Dive</p>
+            <h2>Non-metallic character, ionization potential, affinity, and electronegativity</h2>
+            <div class="quad-grid">
+              <article class="card concept-card">
+                <span class="micro-tag">Non-metallic character</span>
+                <h3>Ease of gaining electrons</h3>
+                <p>Opposite to metallic character. It generally increases across a period and decreases down a group.</p>
+              </article>
+              <article class="card concept-card">
+                <span class="micro-tag">Ionization potential</span>
+                <h3>Energy needed to remove an electron</h3>
+                <p>Generally increases across a period and decreases down a group because outer electrons are either held more tightly or less tightly.</p>
+              </article>
+              <article class="card concept-card">
+                <span class="micro-tag">Electron affinity</span>
+                <h3>Energy change when an atom gains an electron</h3>
+                <p>Usually becomes more favorable across a period and less favorable down a group. Halogens show strong affinity.</p>
+              </article>
+              <article class="card concept-card">
+                <span class="micro-tag">Electronegativity</span>
+                <h3>Attraction for shared electrons</h3>
+                <p>In covalent bonds, atoms pull on the shared pair. It rises across a period and falls down a group. Fluorine is the highest.</p>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section
+          data-background-gradient="linear-gradient(135deg, #101830 0%, #5c2b47 100%)"
+        >
+          <div class="slide-shell">
+            <p class="kicker">Detailed Notes</p>
+            <h2>Causes, school-level exceptions, and definitions you should say clearly</h2>
+            <div class="grid-3">
+              <article class="card note-card">
+                <h3>Ionization potential</h3>
+                <p>
+                  Defined for an isolated gaseous atom. The first ionization potential refers to removing the most loosely bound electron first.
+                </p>
+                <p>
+                  Small irregularities occur because half-filled and fully filled subshell arrangements can be more stable.
+                </p>
+              </article>
+              <article class="card note-card">
+                <h3>Electron affinity</h3>
+                <p>
+                  It is commonly discussed as the energy released when an isolated gaseous atom accepts an electron.
+                </p>
+                <p>
+                  Noble gases are exceptional because their outer shells are already stable.
+                </p>
+              </article>
+              <article class="card note-card">
+                <h3>Electronegativity</h3>
+                <p>
+                  This is a bond concept, not a free-atom concept. It tells how strongly an atom attracts a shared electron pair in a compound.
+                </p>
+                <p>
+                  F is highest, Cs and Fr are among the lowest.
+                </p>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section
+          class="dense-slide"
+          data-background-gradient="linear-gradient(135deg, #10131e 0%, #0d5160 100%)"
+        >
+          <div class="slide-shell">
+            <p class="kicker">Light Elements</p>
+            <h2>Relation between atomic number and mass number for light elements</h2>
+            <div class="grid-2 align-start">
+              <div class="card chart-card">
+                <svg id="massChart" viewBox="0 0 640 380" aria-label="Atomic number and mass number chart"></svg>
+                <p class="footnote">
+                  Using common mass numbers for the first 20 elements to show the pattern clearly.
+                </p>
+              </div>
+              <div class="card stack-card">
+                <div class="bullet-card">
+                  <strong>Atomic number Z</strong>
+                  <p>Number of protons in the nucleus. In a neutral atom, it also equals the number of electrons.</p>
+                </div>
+                <div class="bullet-card">
+                  <strong>Mass number A</strong>
+                  <p>Total number of protons plus neutrons in the nucleus.</p>
+                </div>
+                <div class="bullet-card">
+                  <strong>Pattern for light elements</strong>
+                  <p>For many light elements, the mass number is roughly twice the atomic number because neutrons and protons are present in similar counts.</p>
+                </div>
+                <div class="bullet-card">
+                  <strong>Not an exact rule</strong>
+                  <p>Hydrogen is a clear exception, and isotopes create important variations.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section
+          data-background-gradient="linear-gradient(135deg, #0f1328 0%, #6a3d14 100%)"
+        >
+          <div class="slide-shell">
+            <p class="kicker">Group Comparison</p>
+            <h2>Alkali metals and halogens sit on opposite ends of periodic behavior</h2>
+            <div class="comparison-hero">
+              <div class="duel-card alkali-card">
+                <span class="micro-tag">Group 1</span>
+                <h3>Alkali metals</h3>
+                <p>Li, Na, K and their group members have one valence electron and lose it easily.</p>
+                <div class="compare-list">
+                  <span>Highly electropositive</span>
+                  <span>Form +1 ions</span>
+                  <span>Soft, reactive metals</span>
+                  <span>Reactivity increases down the group</span>
+                </div>
+              </div>
+              <div class="duel-card halogen-card">
+                <span class="micro-tag">Group 17</span>
+                <h3>Halogens</h3>
+                <p>F, Cl and their group members have seven valence electrons and gain one electron readily.</p>
+                <div class="compare-list">
+                  <span>Highly electronegative</span>
+                  <span>Form -1 ions</span>
+                  <span>Reactive non-metals</span>
+                  <span>Reactivity decreases down the group</span>
+                </div>
+              </div>
+            </div>
+            <div class="comparison-grid">
+              <div class="compare-box"><strong>Valence electrons</strong><p>1 in alkali metals, 7 in halogens</p></div>
+              <div class="compare-box"><strong>Ion formation</strong><p>Lose 1 electron vs gain 1 electron</p></div>
+              <div class="compare-box"><strong>Nature of oxides/compounds</strong><p>Alkali oxides are basic; halogens commonly form covalent compounds and acidic hydrogen halides</p></div>
+              <div class="compare-box"><strong>Representative bond</strong><p>NaCl is a classic ionic compound formed by one alkali metal and one halogen</p></div>
+            </div>
+          </div>
+        </section>
+
+        <section
+          data-background-gradient="linear-gradient(135deg, #111625 0%, #374e9a 100%)"
+        >
+          <div class="slide-shell">
+            <p class="kicker">Revision Board</p>
+            <h2>One-slide revision of all major periodic properties</h2>
+            <div class="revision-grid">
+              <article class="card revision-card">
+                <h3>Atomic size</h3>
+                <p>Across: decreases</p>
+                <p>Down: increases</p>
+              </article>
+              <article class="card revision-card">
+                <h3>Metallic character</h3>
+                <p>Across: decreases</p>
+                <p>Down: increases</p>
+              </article>
+              <article class="card revision-card">
+                <h3>Non-metallic character</h3>
+                <p>Across: increases</p>
+                <p>Down: decreases</p>
+              </article>
+              <article class="card revision-card">
+                <h3>Ionization potential</h3>
+                <p>Across: increases</p>
+                <p>Down: decreases</p>
+              </article>
+              <article class="card revision-card">
+                <h3>Electron affinity</h3>
+                <p>Across: usually increases</p>
+                <p>Down: usually decreases</p>
+              </article>
+              <article class="card revision-card">
+                <h3>Electronegativity</h3>
+                <p>Across: increases</p>
+                <p>Down: decreases</p>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section
+          data-background-gradient="linear-gradient(135deg, #0f1225 0%, #4a2f78 100%)"
+        >
+          <div class="slide-shell">
+            <p class="kicker">Quick Check</p>
+            <h2>Interactive quiz for the lecture room</h2>
+            <div id="quizGrid" class="grid-2"></div>
+          </div>
+        </section>
+
+        <section
+          data-background-gradient="linear-gradient(135deg, #091421 0%, #0e6265 100%)"
+        >
+          <div class="slide-shell">
+            <p class="kicker">Takeaway</p>
+            <h2>What students should carry from this lecture</h2>
+            <div class="grid-2 align-start">
+              <div class="card takeaway-card">
+                <div class="takeaway-line">
+                  <span>01</span>
+                  <p>The modern periodic table is organized by atomic number, not atomic mass.</p>
+                </div>
+                <div class="takeaway-line">
+                  <span>02</span>
+                  <p>Periodicity is caused by repeating outer-shell electronic configurations.</p>
+                </div>
+                <div class="takeaway-line">
+                  <span>03</span>
+                  <p>Shells and valency explain why elements combine and why groups behave similarly.</p>
+                </div>
+                <div class="takeaway-line">
+                  <span>04</span>
+                  <p>Every periodic property is controlled by nuclear pull, distance, and shielding.</p>
+                </div>
+                <div class="takeaway-line">
+                  <span>05</span>
+                  <p>Alkali metals and halogens are opposite but complementary examples of periodic behavior.</p>
+                </div>
+              </div>
+              <div class="card">
+                <h3>Suggested speaking close</h3>
+                <p class="support-text top-zero">
+                  The periodic table is chemistry’s map. Once students understand why the map repeats, periodic trends stop looking random and start looking inevitable.
+                </p>
+                <div class="quote-banner">
+                  Use this final line: periodicity is not only a pattern in a chart, it is a pattern in electron arrangement.
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/reveal.js@5/dist/reveal.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
